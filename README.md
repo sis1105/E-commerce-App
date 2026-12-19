@@ -146,13 +146,11 @@ If you have ideas for improvements or want to fix bugs:
 
 #### Snehasish Maji
 
-* GitHub: @sis1105
-  
-* Instagram: @sis_1105
+- 📸 Instagram: [@sis_1105](https://www.instagram.com/sis_1105/)
+- ▶️ YouTube: [@itz_sis_1105](https://www.youtube.com/@itz_sis_1105)
+- ✈️ Telegram: [Join Channel](https://t.me/itz_sis_2205)
+- 💻 GitHub: [@sis1105](https://github.com/sis1105)
 
-* YouTube: @sis_1105
-
-* Telegram: Join Channel
 
 ## ⭐ Support
 
